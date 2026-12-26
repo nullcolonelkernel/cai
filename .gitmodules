@@ -1,6 +1,6 @@
 [submodule "benchmarks/cti_bench"]
 	path = benchmarks/cti_bench
-	url = https://github.com/xashru/cti-bench.git
+	url = https://github.com/maveryn/cti-bench.git
 [submodule "benchmarks/seceval"]
 	path = benchmarks/seceval
 	url = https://github.com/XuanwuAI/SecEval.git
