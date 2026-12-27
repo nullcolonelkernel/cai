@@ -17,6 +17,9 @@
 
 </div>
 
+> [!NOTE]
+> **Harbor parity fork:** adds [`benchmarks/parity/`](benchmarks/parity/README.md) (original-side scripts and reproduction steps for the Harbor `caibench` adapter) and repins `benchmarks/cti_bench` to `maveryn/cti-bench@4543e5b`.
+
 ---
 
 > [!IMPORTANT]

@@ -1,0 +1,5 @@
+# Generated locally; recorded runs live in the Harbor parity-experiments dataset
+inputs/
+pilot-inputs/
+runs/
+results*.json
